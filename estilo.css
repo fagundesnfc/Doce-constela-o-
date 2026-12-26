@@ -65,6 +65,11 @@ footer p{margin:0}
   .fotos li:first-child{grid-column:span 2}
   .botao{width:100%}
   .inicio{padding-top:24px}.inicio h1{font-size:36px;margin-bottom:10px}.inicio p{font-size:17px;margin-bottom:18px}
-  .atalhos{gap:10px;max-width:none}.atalhos a{gap:10px;padding:12px;font-size:16px}
+  .atalhos{gap:4px 10px;max-width:none}
+  .atalhos a,.atalhos li:first-child a{justify-content:center;gap:7px;min-height:46px;padding:0 6px;border-radius:23px;font-size:14px;white-space:nowrap}
+  .atalhos svg{width:17px;height:17px}
+  .atalhos li:nth-child(-n+2) svg{display:none}
+  .atalhos li:nth-child(n+3) a{background:none;color:#fff;font-weight:600}
+  .inicio .onde{margin:8px 0 0;font-size:15px;text-align:center;max-width:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.botao,.atalhos a{transition:none}}
